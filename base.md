@@ -46,24 +46,24 @@
 |util_sleep|跨平台休眠函数（粒度为毫秒）
 
 ##ImPduBase.h
-（Pdu应该是协议数据单元的缩写）
+（Pdu应该是**协议数据单元**或**分组数据单元**的缩写）
 
 用宏和大量的枚举定义了许多常量。其次是12个结构体类型和一个类。
 ###结构体
-|结构体|描述
+|结构体类型|描述
 |----|---
-|user_info_t|
-|client_user_info_t|
-|department_info_t|
-|client_department_info_t|
-|user_stat_t|
-|client_user_stat_t|
-|user_conn_stat_t|
-|server_msg_t|
-|UserUnreadMsgCnt_t|
-|ip_addr|
-|svr_ip_addr|
-|PduHeader_t|
+|user_info_t|用户信息
+|client_user_info_t|客户端用户信息
+|department_info_t|部门信息
+|client_department_info_t|客户端部门信息
+|user_stat_t|用户状态
+|client_user_stat_t|客户端用户状态
+|user_conn_stat_t|用户连接状态
+|server_msg_t|服务端消息类型
+|UserUnreadMsgCnt_t|用户当前未读消息
+|ip_addr|ip地址
+|svr_ip_addr|服务端ip地址
+|PduHeader_t|pdu报头
 
 ### 类
 - CImPdu
