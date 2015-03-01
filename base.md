@@ -49,7 +49,7 @@
 （Pdu应该是协议数据单元的缩写）
 
 用宏和大量的枚举定义了许多常量。其次是几种结构体类型和一个类。
-- [x] 结构体
+###结构体
 - user_info_t
 - client_user_info_t
 - department_info_t
@@ -62,7 +62,8 @@
 - ip_addr
 - svr_ip_addr
 - PduHeader_t
-- [x] 类
+
+### 类
 - CImPdu
   - m_buf : CSimpleBuffer
   - m_incoming_buf : uchar_t*
