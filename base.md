@@ -50,18 +50,20 @@
 
 用宏和大量的枚举定义了许多常量。其次是12个结构体类型和一个类。
 ###结构体
-- user_info_t
-- client_user_info_t
-- department_info_t
-- client_department_info_t
-- user_stat_t
-- client_user_stat_t
-- user_conn_stat_t
-- server_msg_t
-- UserUnreadMsgCnt_t
-- ip_addr
-- svr_ip_addr
-- PduHeader_t
+|结构体|描述
+|----|---
+|user_info_t|
+|client_user_info_t|
+|department_info_t|
+|client_department_info_t|
+|user_stat_t|
+|client_user_stat_t|
+|user_conn_stat_t|
+|server_msg_t|
+|UserUnreadMsgCnt_t|
+|ip_addr|
+|svr_ip_addr|
+|PduHeader_t|
 
 ### 类
 - CImPdu
