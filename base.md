@@ -44,3 +44,27 @@
 |logger|日志生成器：自动创建并编写日志文件。当日志文件超过限定大小时则新建一个日志文件
 |get_tick_count|返回毫秒数：将timeval结构中的`秒数*1000+微秒数/1000`的值返回
 |util_sleep|跨平台休眠函数（粒度为毫秒）
+
+##ImPduBase.h
+（Pdu应该是协议数据单元的缩写）
+
+用宏和大量的枚举定义了许多常量。其次是几种结构体类型和一个类。
+- [x] 结构体
+- user_info_t
+- client_user_info_t
+- department_info_t
+- client_department_info_t
+- user_stat_t
+- client_user_stat_t
+- user_conn_stat_t
+- server_msg_t
+- UserUnreadMsgCnt_t
+- ip_addr
+- svr_ip_addr
+- PduHeader_t
+- [x] 类
+- CImPdu
+  - m_buf : CSimpleBuffer
+  - m_incoming_buf : uchar_t*
+  - m_incoming_len :	uint32_t		
+  - PduHeader_t : m_pdu_header;		
