@@ -1,3 +1,5 @@
+##ostype.h
+定义了很多数据类型，为跨平台打下基础
 ##UtilPdu.h
 ###类
 - CSimpleBuffer
