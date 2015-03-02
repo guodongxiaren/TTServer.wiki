@@ -71,3 +71,43 @@
   - m_incoming_buf : uchar_t*
   - m_incoming_len :	uint32_t		
   - PduHeader_t : m_pdu_header;		
+
+##CImPduClient
+定义了CImPdu的几个子类
+
+|子类|描述
+|-----|-----
+CImPduHearbeat|
+CImPduMsgServRequest|
+CImPduMsgServResponse|
+CImPduLoginRequest|登录请求
+CImPduLoginResponse|登录响应
+CImPduKickUser|踢用户
+CImPduClientBuddyListRequest|
+CImPduClientFriendList|
+CImPduClientOnlineFriendList|在线好友列表
+CImPduClientFriendNotify|好友通知
+CImPduClientUserStatusRequest|用户状态请求
+CImPduClientUserStatusResponse|用户状态响应
+CImPduClientUsersStatusRequest|
+CImPduClientUsersStatusResponse|
+CImPduClientMsgData|
+CImPduClientMsgDataAck|
+CImPduClientMsgReadAck|
+CImPduClientP2PCmdMsg|
+CImPduClientTimeRequest|时间请求
+CImPduClientTimeResponse|时间响应
+CImPduClientUnreadMsgCntRequest|当前未读消息请求
+CImPduClientUnreadMsgCntResponse|当前未读消息响应
+CImPduClientUnreadMsgRequest|未读消息请求
+CImPduClientMsgListResponse|消息列表响应
+CImPduClientAllUserRequest|所有用户请求
+CImPduClientUserInfoRequest|用户信息请求
+CImPduClientUserInfoResponse|用户信息响应
+CImPduClientDBQueryRequest|数据库查询请求
+CImPduClientDBQueryResponse|数据库查询响应
+CImPduClientRemoveSessionRequest|
+CImPduClientRemoveSessionResponse|
+CImPduClientServiceSetting|服务设置
+CImPduClientDepartmentRequest|部门信息请求
+CImPduClientDepartmentResponse|部门信息响应
