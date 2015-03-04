@@ -73,11 +73,11 @@
   - PduHeader_t : m_pdu_header;		
 
 >报文解析流程
->>- 通过ReadHeader()函数解析服务字段（service_id/module_id），然后通过switch语句将不同的服务交付给不同的（**私有**）服务解析函数。
-- 服务解析函数的参数中有命令字段（command_id），通过解析该字段然后通过switch语句将不同的命令交付给不同的服务命令处理类（new一个对象）
+- 通过ReadHeader()函数解析服务字段（service_id/module_id），然后通过switch语句将不同的服务交付给不同的（**私有**）服务解析函数。
+- 服务解析函数的参数中有命令字段（command_id），通过解析该字段然后通过switch语句将不同的命令交付给不同的**服务-命令处理类**（new一个对象）
 
 ##CImPduClient.h
-定义了CImPdu的几个子类
+定义了CImPdu的几个子类，姑且称为**服务-命令处理类**
 
 |子类|描述
 |-----|-----
