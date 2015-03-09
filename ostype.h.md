@@ -7,5 +7,6 @@
 
 ###callback_t
 ```c
-typedef void (*callback_t)(void* callback_data, uint8_t msg, uint32_t handle, void* pParam);
+typedef void (*callback_t)(void* callback_data, 
+        uint8_t msg, uint32_t handle, void* pParam);
 ```
