@@ -11,7 +11,7 @@
 |ImPduGroup.h|CImPduBse子类
 |ImPduServer.h|CImPduBse子类
 |impdu.h|无实际功能，仅仅包含ImPdu*系列的五个头文件
-|EventDispatch.h|`时间调度器`类CEventDispatch（单例模式）
+|EventDispatch.h|`事件调度器`类CEventDispatch（单例模式）
 ||
 |imconn.h|
 
