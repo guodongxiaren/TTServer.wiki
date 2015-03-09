@@ -1,4 +1,4 @@
-###类
+##类
 - CThread
   - m_thread_id :pthread_t
 - CEventThread :CThread
